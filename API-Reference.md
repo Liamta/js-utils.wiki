@@ -92,6 +92,7 @@ Checks if DOM Element(s) is node list.
     // returns bool
 ```
 
+
 `.isNode` -
 Checks if DOM Element(s) is HTML Collection.
 ```Javascript
