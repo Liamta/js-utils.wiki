@@ -39,7 +39,7 @@ Get valid DOM Element or element collections. You can pass the method a class na
     console.log(element);
     // returns <div data-element="main"></div>
 ```
-
+<br>
 `.createEl` -
 Create valid DOM Element and optionally pass it an object of attributes (styles, src's etc).
 ```Javascript
@@ -50,25 +50,25 @@ Create valid DOM Element and optionally pass it an object of attributes (styles,
     console.log(element);
     // returns <div class="main" style="height: 100px, width: 100px"></div>
 ```
-
+<br>
 `.addClass` -
 Add class to DOM Element
 ```Javascript
     Utils.addClass(element, 'main');
 ```
-
+<br>
 `.removeClass` -
 Add class to DOM Element
 ```Javascript
     Utils.removeClass(element, 'main');
 ```
-
+<br>
 `.toggleClass` -
 Add class to DOM Element
 ```Javascript
     Utils.toggleClass(element, 'main');
 ```
-
+<br>
 `.containsClass` -
 Add class to DOM Element
 ```Javascript
@@ -77,14 +77,14 @@ Add class to DOM Element
         // returns <div class="main"></div>
     };
 ```
-
+<br>
 `.isNode` -
 Checks if DOM Element is node.
 ```Javascript
     Utils.isNode(element);
     // returns bool
 ```
-
+<br>
 `.isNodeList` -
 Checks if DOM Element(s) is node list.
 ```Javascript
@@ -92,8 +92,7 @@ Checks if DOM Element(s) is node list.
     // returns bool
 ```
 
-
-`.isNode` -
+`.isCollection` -
 Checks if DOM Element(s) is HTML Collection.
 ```Javascript
     Utils.isCollection(element);
