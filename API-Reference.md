@@ -11,7 +11,7 @@ Methods provided for general Javascript usage as well as DOM Manipulation
         console.log(arrayItem, index);
     });
 ```
-
+<br>
 `.forEach` -Iterate over an objects keys to retrieve their values.
 ```Javascript
     var object = {
