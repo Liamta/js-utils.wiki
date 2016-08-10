@@ -28,10 +28,10 @@ ____________________________________________________________
 
 ### DOM Manipulation API
 
-`.getEl` -
+`.getElement` -
 Get valid DOM Element or element collections. You can pass the method a class name, id, data attribute or string to retrieve elements;
 ```Javascript
-    var element = Utils.getEl('.main');
+    var element = Utils.getElement('.main');
     console.log(element);
     // returns <div class="main"></div>
     
@@ -40,15 +40,23 @@ Get valid DOM Element or element collections. You can pass the method a class na
     // returns <div data-element="main"></div>
 ```
 <br>
-`.createEl` -
+`.createElement` -
 Create valid DOM Element and optionally pass it an object of attributes (styles, src's etc).
 ```Javascript
-    var element = Utils.createEl('div', {
+    var element = Utils.createElement('div', {
         class: 'main',
         style: 'height: 100px, width: 100px',
     });
     console.log(element);
     // returns <div class="main" style="height: 100px, width: 100px"></div>
+```
+<br>
+<br>
+`.removeElement` -
+Create valid DOM Element and optionally pass it an object of attributes (styles, src's etc).
+```Javascript
+    Utils.removeElement('div');
+    // returns removed element as reference
 ```
 <br>
 `.addClass` -
