@@ -51,12 +51,26 @@ Create valid DOM Element and optionally pass it an object of attributes (styles,
     // returns <div class="main" style="height: 100px, width: 100px"></div>
 ```
 <br>
-<br>
 `.removeElement` -
 Create valid DOM Element and optionally pass it an object of attributes (styles, src's etc).
 ```Javascript
     Utils.removeElement('div');
     // returns removed element as reference
+```
+<br>
+`.html` -
+Add HTML to DOM Element
+```Javascript
+    Utils.html(element, 'This is the new HTML!');
+```
+<br>
+`.style` -
+Add HTML to DOM Element
+```Javascript
+    Utils.style(element, {
+        height: '100px',
+        width: '100px'
+    });
 ```
 <br>
 `.addClass` -
@@ -99,7 +113,7 @@ Checks if DOM Element(s) is node list.
     Utils.isNodeList(element);
     // returns bool
 ```
-
+<br>
 `.isCollection` -
 Checks if DOM Element(s) is HTML Collection.
 ```Javascript
