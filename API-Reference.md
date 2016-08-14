@@ -2,7 +2,7 @@
 Methods provided for general Javascript usage as well as DOM Manipulation
 
 
-### General API
+## General API
 
 `.each` - Iterate over an array, html collection, node list etc.
 ```Javascript
@@ -23,10 +23,24 @@ Methods provided for general Javascript usage as well as DOM Manipulation
         console.log(key, value);
     });
 ```
+<br>
+`.distanceBetween` - Find the distance between two x & y objects.
+```Javascript
+    var objA = {
+        x: 10,
+        y: 10
+    };
+    var objB = {
+        x: 20,
+        y: 20
+    };
 
-____________________________________________________________
+    var theDistance = Utils.distanceBetween(objA, objB);
+    console.log(theDistance);
 
-### DOM Manipulation API
+```
+
+## DOM Manipulation API
 
 `.getElement` -
 Get valid DOM Element or element collections. You can pass the method a class name, id, data attribute or string to retrieve elements;
