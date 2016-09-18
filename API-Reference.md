@@ -50,7 +50,7 @@ Get valid DOM Element or element collections. You can pass the method a class na
     console.log(element);
     // returns <div class="main"></div>
     
-    var element = Utils.getEl('[data-element="main"]');
+    var element = Utils.getElement('[data-element="main"]');
     console.log(element);
     // returns <div data-element="main"></div>
 ```
