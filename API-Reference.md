@@ -19,6 +19,7 @@ Methods provided for general Javascript usage as well as DOM Manipulation
         prop2: 'property 2',
         prop3: 'property 3'
     };
+
     Utils.forEach(object, function(key, value) {
         console.log(key, value);
     });
